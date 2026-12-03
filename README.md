@@ -1,5 +1,6 @@
 # Dinesh Ojha
-Founder: https://www.sweprep.com
+[https://www.sweprep.com](https://sweprep.com/)
+[https://](https://sweprep.com/blog)
 
 Fullstack Engineer at SecurityPal (September 2023 – Present)  
 Kathmandu, Nepal  
